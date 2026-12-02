@@ -3,6 +3,7 @@ import { siteConfig } from "@/lib/site";
 
 const navItems = [
   { label: "Products", href: "/products" },
+  { label: "Fishing lights (ES)", href: "/es/luces-de-pesca" },
   { label: "Applications", href: "/applications" },
   { label: "Catalog", href: "/catalog" },
   { label: "Guides", href: "/blog" },

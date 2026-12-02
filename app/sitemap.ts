@@ -4,6 +4,7 @@ import { blogPosts } from "@/lib/blogPosts";
 import { productPages } from "@/lib/productPages";
 import { solutionPages } from "@/lib/solutionPages";
 import { siteConfig } from "@/lib/site";
+import { fishingLights, fishingPath } from "@/lib/fishingLights";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -13,7 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const solutionRoutes = solutionPages.map((solution) => `/solutions/${solution.slug}`);
   const blogRoutes = blogPosts.map((post) => `/blog/${post.slug}`);
 
-  return [...staticRoutes, "/applications", ...productRoutes, ...applicationRoutes, ...solutionRoutes, ...blogRoutes].map((route) => ({
+  const fishingRoutes = [fishingPath, ...fishingLights.map(p => fishingPath + "/" + p.slug)];
+  return [...staticRoutes, "/applications", ...fishingRoutes, ...productRoutes, ...applicationRoutes, ...solutionRoutes, ...blogRoutes].map((route) => ({
     url: `${siteConfig.url}${route}`,
     lastModified: now,
     changeFrequency: route === "" ? "weekly" : "monthly",

@@ -1,6 +1,15 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { fishingLights, fishingPath, fishingQuote } from "@/lib/fishingLights";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export function FloatingWhatsApp() {
+  const path = usePathname() || "/";
+  if (path === fishingPath || path.startsWith(fishingPath + "/")) {
+    const product = fishingLights.find(p => path === fishingPath + "/" + p.slug);
+    return <a lang="es" className="fixed bottom-3 right-3 z-50 rounded-full bg-emerald-700 px-5 py-3 font-bold text-white shadow-lg" href={fishingQuote(product?.name || "el catálogo de luces de pesca")}>WhatsApp</a>;
+  }
   return (
     <WhatsAppLink
       floating source="Floating WhatsApp"

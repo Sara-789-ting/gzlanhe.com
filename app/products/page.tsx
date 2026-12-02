@@ -311,6 +311,11 @@ export default function ProductsPage() {
             </div>
           </div>
         </section>
+        <section className="section-shell py-12">
+          <h2 className="text-3xl font-bold text-ink">Marine LED fishing lights</h2>
+          <p className="my-3 text-slate-700">Compare 400 W and 600 W submersible lights with a 1300 W deck-mounted projector for night fishing.</p>
+          <Link className="focus-ring font-bold text-ocean underline" href="/es/luces-de-pesca" lang="es">Ver modelos y fichas técnicas en español</Link>
+        </section>
       </main>
       <Footer />
     </>

@@ -1,0 +1,59 @@
+.pesca{font-family:Arial,Helvetica,sans-serif;color:#0a323c;background:#fff;--accent:#007d7e}
+.pesca-wrap{width:min(1180px,90%);margin:auto}
+.pesca-nav{background:#052e3a;color:white}
+.pesca-nav .pesca-wrap,.pesca footer .pesca-wrap{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;padding-block:1.2rem}
+.pesca-brand{font-size:1.9rem;font-weight:900;letter-spacing:-.085em}
+.pesca-brand span{font-size:.7rem;vertical-align:top;margin-left:3px}
+.pesca nav{display:flex;gap:1.5rem}
+.pesca nav a:hover,.pesca footer a:hover{text-decoration:underline}
+.pesca-hero{color:white;background:linear-gradient(95deg,rgba(2,29,36,.96) 10%,rgba(3,38,44,.86) 40%,rgba(1,26,25,.15) 90%),url('/pesca/cardumen.webp') center 55%/cover;padding:clamp(4rem,9vw,9rem) 0}
+.pesca h1,.pesca h2,.pesca h3{line-height:1.08;font-weight:750;letter-spacing:-.045em;color:inherit}
+.pesca h1{font-size:clamp(2.8rem,6vw,5.6rem);max-width:13ch}
+.pesca h2{font-size:clamp(2rem,3.5vw,3.25rem);margin:0 0 1.6rem}
+.pesca h3{font-size:1.45rem;margin:0 0 .6rem}
+.pesca p{font-size:1.05rem;line-height:1.65;margin:.5rem 0 1.25rem}
+.pesca-hero p{max-width:52ch}
+.pesca p.kicker{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.78rem;color:#007075;margin:0 0 .8rem}
+.pesca-hero p.kicker{color:#a4efcf}
+.pesca-button{display:inline-block;border:0;border-radius:5px;background:#076763;color:white;font-weight:700;padding:.9rem 1.35rem;cursor:pointer}
+.pesca-hero .pesca-button{background:#a6f0c9;color:#032f32}
+.pesca-button:hover{filter:brightness(.94)}
+.pesca-block{padding-block:clamp(3rem,6vw,5.5rem)}
+.pesca-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.pesca-card{display:block;border:1px solid #cddbd9;border-radius:8px;overflow:hidden}
+.pesca-card:hover{border-color:#14746e}
+.pesca-photo{display:grid;place-items:center;background:white}
+.pesca-photo img{height:220px;width:85%;object-fit:contain;padding:12px}
+.pesca-caption{padding:1.3rem;background:#f4f8f7}
+.pesca-caption span,.pesca-text,.pesca-band a{color:#006c67;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.pesca-text{display:inline-block;margin-top:1.2rem}
+.pesca-band{background:#edf5f2;padding:clamp(3rem,6vw,5rem) 0}
+.pesca-split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.5rem,5vw,5rem)}
+.taller img{height:360px;width:100%;object-fit:cover;object-position:center 63%;border-radius:5px}
+.clips{margin-top:2rem}
+.clips video{width:100%;height:260px;object-fit:contain;background:#07303a}
+.clips figcaption{padding-top:.55rem}
+.pesca form{display:grid;gap:.8rem}
+.pesca label{display:grid;gap:.35rem;font-weight:600}
+.pesca select,.pesca input,.pesca textarea{background:white;padding:.7rem;border:1px solid #abc2c1;border-radius:4px;color:#12383a;min-width:0;width:100%;font:inherit}
+.pesca footer{background:#052e3a;color:white;padding-block:1rem}
+.pesca footer a{font-size:.95rem}
+.detail{margin:2.5rem 0 4rem}
+.detail h1{font-size:clamp(2.5rem,4vw,4rem)}
+.detail .pesca-photo img{height:min(350px,65vw)}
+.pesca dl{margin-bottom:2rem}
+.pesca dl div{display:grid;grid-template-columns:1fr 1.6fr;gap:1rem;padding:.85rem 1rem;border-bottom:1px solid #cedbd8}
+.pesca dl div:nth-child(odd){background:#f3f7f5}
+.pesca dt{font-weight:650}
+.pesca dd{margin:0}
+.pesca :focus-visible{outline:3px solid #e18d15;outline-offset:3px}
+@media(max-width:720px){.pesca-grid,.pesca-split{grid-template-columns:1fr}
+.pesca nav{gap:.7rem;font-size:.9rem}
+.pesca-nav .pesca-wrap{gap:.5rem}
+.pesca-brand{font-size:1.6rem}
+.pesca-hero{background-position:65% center}
+.pesca-block{padding-block:2.6rem}
+.pesca-hero h1{font-size:3rem}
+.clips video{height:300px}
+.pesca footer{padding-bottom:3.5rem}
+}
