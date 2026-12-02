@@ -57,3 +57,13 @@
 .clips video{height:300px}
 .pesca footer{padding-bottom:3.5rem}
 }
+.pesca-product-media{margin:3.5rem 0}
+.pesca-model-media{display:grid;grid-template-columns:minmax(220px,.85fr) 1.5fr;gap:1.5rem;align-items:start}
+.pesca-model-media video,.pesca-sea-clips video{display:block;max-height:480px;width:100%;object-fit:contain;background:#092d33;border-radius:8px}
+.pesca-model-media video{height:clamp(280px,36vw,480px)}
+.pesca-gallery,.pesca-sea-clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.pesca-gallery img{width:100%;height:180px;object-fit:contain;border:1px solid #dce7e6;border-radius:6px;background:#fff}
+.pesca-model-media figcaption,.pesca-sea-clips figcaption{margin-top:.45rem;color:#35565e;font-size:.95rem}
+.pesca-sea-clips{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pesca-sea-clips video{height:310px}
+@media(max-width:740px){.pesca-model-media{grid-template-columns:1fr}.pesca-sea-clips{grid-template-columns:repeat(2,minmax(0,1fr))}.pesca-gallery img{height:135px}.pesca-sea-clips video{height:245px}}

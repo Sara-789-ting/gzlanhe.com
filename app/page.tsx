@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Award, BadgeCheck, Factory, Globe2, PackageCheck, ShieldCheck, Star, Truck } from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { FishingShowcase } from "@/components/FishingShowcase";
 import { ContactActions } from "@/components/ContactActions";
 import { InquiryForm } from "@/components/InquiryForm";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
@@ -89,6 +90,7 @@ export default function Home() {
         </section>
         <section className="sales-band" aria-label="Featured product"><div className="section-shell flex flex-wrap items-center justify-between gap-6"><div><h2>35W RGB with Tuya control</h2><p>A configuration for your pool lighting range. Confirm quantity, destination and accessories before ordering.</p></div><Link className="sales-secondary px-5 py-3 rounded-md" href={featuredPath}>View configuration</Link></div></section>
 
+        <FishingShowcase />
         <section id="products" className="py-20">
           <div className="section-shell">
             <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
